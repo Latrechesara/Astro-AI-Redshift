@@ -1,0 +1,4 @@
+Model,Best_R2,Search_Time,Best_Params
+AdaBoost,0.2981666663242086,35.94,"{'n_estimators': 50, 'learning_rate': 0.01}"
+GBM,0.7222905507748265,55.79,"{'n_estimators': 200, 'max_depth': 5, 'learning_rate': 0.1}"
+HistGBM,0.7084188681276881,23.72,"{'max_iter': 200, 'max_depth': None, 'learning_rate': 0.1}"
