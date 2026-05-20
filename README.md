@@ -1,7 +1,6 @@
-# 🚀 Astro AI RedShift – Intelligent Machine Learning Dashboard
+#  Astro AI RedShift – Intelligent Machine Learning Dashboard
 
-## <img width="1327" height="589" alt="ASTROAI" src="https://github.com/user-attachments/assets/1732ee2c-6da3-40cf-85c9-156c0ea381e1" />
- Overview
+
 
 Astro AI RedShift is an end-to-end **Machine Learning dashboard application** that combines predictive analytics, data exploration, and interactive visualization in a modern web interface.
 
